@@ -1,4 +1,4 @@
-[![github pages](https://github.com/mshafiee/astrology.ir/actions/workflows/gh-pages.yml/badge.svg)](https://github.com/mshafiee/astrology.ir/actions/workflows/gh-pages.yml)
+[![github pages](https://github.com/astrology-labs/astrology.ir/actions/workflows/gh-pages.yml/badge.svg)](https://github.com/astrology-labs/astrology.ir/actions/workflows/gh-pages.yml)
 # Astrology.ir
 Delving into the Mysteries of Persian Astrology: Investigating Astrological Phenomena through Research and Data Analysis
 
